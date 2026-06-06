@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    
+    <style>
+        .hero{
+            background: url('https://live.staticflickr.com/3175/3447941131_5768e1f6a7_z.jpg');
+            height: 80vh;
+            color: white;
+            display: flex;
+            align-items:center ;
+            justify-content: center;
+            text-align: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+        }
+        .hero-content{
+    background:rgba(0,0,0,0.6);
+    padding:30px;
+    border-radius:10px;
+}
+.gallery-img{
+    height:250px;
+    object-fit:cover;
+}
+footer{
+    background:#212529;
+    color:white;
+    padding:20px;
+    text-align:center;
+}
+    </style>
+</head>
+<body style="background-color: beige;">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+document.getElementById("regForm")
+.addEventListener("submit", function(e){
+e.preventDefault();
+document.getElementById("successMsg")
+.classList.remove("d-none");
+});
+</script>
+  
+    
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+<div class="container">
+<a class="navbar-brand" href="#">College Events</a>
+
+<button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+data-bs-target="#menu">
+<span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse" id="menu">
+<ul class="navbar-nav ms-auto">
+<li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+<li class="nav-item"><a class="nav-link" href="#events">Events</a></li>
+<li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+<li class="nav-item"><a class="nav-link" href="#registration">Registration</a></li>
+<li class="nav-item"><a class="nav-link" href="#schedule">Schedule</a></li>
+<li class="nav-item"><a class="nav-link" href="#faq">FAQ</a></li>
+<li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+</ul>
+</div>
+</div>
+</nav>
+<section id="home">
+    <div class="hero">
+        <div class="hero-content">
+            <h1>College Event Management System</h1>
+            <p>Technical, Cultural & Innovation Events 2026</p>
+            <a href="#registration" class="btn btn-warning btn-lg">Register Now</a>
+        </div>
+
+    </div>
+
+    <!--carousel-->
+    <div id="eventCarousel" class="carousel slide mt-4 " data-bs-ride="carousel">
+        <div class="carousel-inner">
+
+            <div class="carousel-item active">
+                <img src="https://th.bing.com/th/id/OIP.VRBDDGLThO_ogBDbstjdGgHaE3?w=319&h=180&c=7&r=0&o=7&pid=1.7&rm=3"
+                class="d-block w-100" height="450px">
+            </div>
+
+            <div class="carousel-item active">
+                <img src="https://img.freepik.com/premium-photo/students-walking-class-vibrant-university-life-diverse-academic-environment-generative-ai_762139-6369.jpg?w=2000"
+                class="d-block w-100" height="450px">
+            </div>
+            
+            <div class="carousel-item active">
+                <img src="https://tse1.mm.bing.net/th/id/OIP.4XGKC_rE7_e0OCcouSucIwHaE8?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+                class="d-block w-100" height="450px">
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button"
+        data-bs-target="#eventCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button"
+        data-bs-target="#eventCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+        </button>
+    </div>
+</section>
+
+<!--events Page-->
+
+<section id="events" class="container py-5">
+    <h2 class="text-center mb-4">Upcoming Events</h2>
+    <div class="row g-4">
+
+        <div class="col-md-4">
+            <div class="card h-100">
+              <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=500"
+                class="card-img-top">
+                <div class="card-body">
+                <h5>Technical Quiz</h5>
+                <p>Date: 10 Aug 2025</p>
+                <p>Venue: Seminar Hall</p>
+                <button class="btn btn-primary"
+                data-bs-toggle="modal"
+                data-bs-target="#registerModal">
+                Register
+            </button>  
+            </div>
+        </div>
+    </div>
+<div class="col-md-4">
+<div class="card h-100">
+<img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?w=500"
+class="card-img-top">
+<div class="card-body">
+<h5>Hackathon</h5>
+<p>Date: 11 Aug 2025</p>
+<p>Venue: Lab 1</p>
+<button class="btn btn-primary"
+data-bs-toggle="modal"
+data-bs-target="#registerModal">
+Register
+</button>
+</div>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card h-100">
+<img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?w=500"
+class="card-img-top">
+<div class="card-body">
+<h5>Poster Presentation</h5>
+<p>Date: 12 Aug 2025</p>
+<p>Venue: Gallery Hall</p>
+<button class="btn btn-primary"
+data-bs-toggle="modal"
+data-bs-target="#registerModal">
+Register
+</button>
+</div>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card h-100">
+<img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=500"
+class="card-img-top">
+<div class="card-body">
+<h5>Coding Contest</h5>
+<p>Date: 13 Aug 2025</p>
+<p>Venue: Computer Lab</p>
+<button class="btn btn-primary"
+data-bs-toggle="modal"
+data-bs-target="#registerModal">
+Register
+</button>
+</div>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card h-100">
+<img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=500"
+class="card-img-top">
+<div class="card-body">
+<h5>Project Expo</h5>
+<p>Date: 14 Aug 2025</p>
+<p>Venue: Exhibition Hall</p>
+<button class="btn btn-primary"
+data-bs-toggle="modal"
+data-bs-target="#registerModal">
+Register
+</button>
+</div>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card h-100">
+<img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=500"
+class="card-img-top">
+<div class="card-body">
+<h5>Cultural Fest</h5>
+<p>Date: 15 Aug 2025</p>
+<p>Venue: Open Auditorium</p>
+<button class="btn btn-primary"
+data-bs-toggle="modal"
+data-bs-target="#registerModal">
+Register
+</button>
+</div>
+</div>
+</div>
+
+</div>
+</section>
+
+<section id="registration" class="container py-5">
+<h2 class="text-center mb-4">Event Registration</h2>
+
+<form id="regForm">
+<div class="row">
+
+<div class="col-md-6 mb-3">
+<input type="text" class="form-control"
+placeholder="Student Name" required>
+</div>
+
+<div class="col-md-6 mb-3">
+<input type="text" class="form-control"
+placeholder="Roll Number" required>
+</div>
+
+<div class="col-md-6 mb-3">
+<input type="text" class="form-control"
+placeholder="Branch" required>
+</div>
+
+<div class="col-md-6 mb-3">
+<input type="email" class="form-control"
+placeholder="Email" required>
+</div>
+
+<div class="col-md-6 mb-3">
+<input type="tel" class="form-control"
+placeholder="Mobile Number" required>
+</div>
+
+<div class="col-md-6 mb-3">
+<select class="form-select">
+<option>Select Event</option>
+<option>Technical Quiz</option>
+<option>Hackathon</option>
+<option>Poster Presentation</option>
+<option>Coding Contest</option>
+<option>Project Expo</option>
+<option>Cultural Fest</option>
+</select>
+</div>
+
+</div>
+
+<button class="btn btn-success">Submit</button>
+</form>
+
+<div id="successMsg" class="alert alert-success mt-3 d-none">
+Registration Successful!
+</div>
+
+</section>
+
+<!-- Event Schedule -->
+<section id="schedule" class="container py-5">
+<h2 class="text-center mb-4">Event Schedule</h2>
+
+<table class="table table-striped table-hover">
+<thead class="table-dark">
+<tr>
+<th>Time</th>
+<th>Event</th>
+<th>Venue</th>
+</tr>
+</thead>
+
+<tbody>
+<tr>
+<td>09:00 AM</td>
+<td>Technical Quiz</td>
+<td>Seminar Hall</td>
+</tr>
+
+<tr>
+<td>10:30 AM</td>
+<td>Hackathon</td>
+<td>Lab 1</td>
+</tr>
+
+<tr>
+<td>12:00 PM</td>
+<td>Poster Presentation</td>
+<td>Gallery Hall</td>
+</tr>
+
+<tr>
+<td>02:00 PM</td>
+<td>Coding Contest</td>
+<td>Computer Lab</td>
+</tr>
+
+<tr>
+<td>03:30 PM</td>
+<td>Project Expo</td>
+<td>Exhibition Hall</td>
+</tr>
+
+<tr>
+<td>05:00 PM</td>
+<td>Cultural Fest</td>
+<td>Open Auditorium</td>
+</tr>
+</tbody>
+
+</table>
+</section>
+
+<!-- Gallery -->
+<section id="gallery" class="container py-5">
+<h2 class="text-center mb-4">Gallery</h2>
+
+<div class="row g-4">
+
+<div class="col-md-4">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1511578314322-379afb476865?w=600"
+class="card-img-top gallery-img">
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=600"
+class="card-img-top gallery-img">
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=600"
+class="card-img-top gallery-img">
+</div>
+</div>
+
+</div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="container py-5">
+<h2 class="text-center mb-4">FAQ</h2>
+
+<div class="accordion" id="faqAccordion">
+
+<div class="accordion-item">
+<h2 class="accordion-header">
+<button class="accordion-button"
+data-bs-toggle="collapse"
+data-bs-target="#q1">
+How to register?
+</button>
+</h2>
+<div id="q1" class="accordion-collapse collapse show">
+<div class="accordion-body">
+Fill out the registration form and submit.
+</div>
+</div>
+</div>
+
+<div class="accordion-item">
+<h2 class="accordion-header">
+<button class="accordion-button collapsed"
+data-bs-toggle="collapse"
+data-bs-target="#q2">
+Is there a registration fee?
+</button>
+</h2>
+<div id="q2" class="accordion-collapse collapse">
+<div class="accordion-body">
+No, participation is free.
+</div>
+</div>
+</div>
+
+<div class="accordion-item">
+<h2 class="accordion-header">
+<button class="accordion-button collapsed"
+data-bs-toggle="collapse"
+data-bs-target="#q3">
+Can I participate in multiple events?
+</button>
+</h2>
+<div id="q3" class="accordion-collapse collapse">
+<div class="accordion-body">
+Yes, students can register for multiple events.
+</div>
+</div>
+</div>
+
+</div>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="container py-5">
+<h2 class="text-center mb-4">Contact Us</h2>
+
+<div class="row">
+
+<div class="col-md-6">
+<form>
+<input type="text" class="form-control mb-3"
+placeholder="Name">
+
+<input type="email" class="form-control mb-3"
+placeholder="Email">
+
+<textarea class="form-control mb-3"
+rows="4"
+placeholder="Message"></textarea>
+
+<button class="btn btn-primary">
+Send Message
+</button>
+</form>
+</div>
+
+<div class="col-md-6">
+<h4>Coordinator Details</h4>
+<p><strong>Name:</strong> Event Coordinator</p>
+<p><strong>Phone:</strong> +91 9876543210</p>
+<p><strong>Email:</strong> coordinator@college.edu</p>
+
+<h5>Social Media</h5>
+<a href="#" class="btn btn-outline-primary">Facebook</a>
+<a href="#" class="btn btn-outline-danger">Instagram</a>
+<a href="#" class="btn btn-outline-info">Twitter</a>
+</div>
+
+</div>
+</section>
+
+<!-- Modal -->
+<div class="modal fade" id="registerModal">
+<div class="modal-dialog">
+<div class="modal-content">
+
+<div class="modal-header">
+<h5 class="modal-title">Event Registration</h5>
+<button class="btn-close"
+data-bs-dismiss="modal"></button>
+</div>
+
+<div class="modal-body">
+Please fill the registration form below to participate.
+</div>
+
+<div class="modal-footer">
+<button class="btn btn-secondary"
+data-bs-dismiss="modal">
+Close
+</button>
+</div>
+
+</div>
+</div>
+</div>
+
+<footer>
+<p>© 2025 College Event Management System</p>
+</footer>
+
+</body>
+</html>
